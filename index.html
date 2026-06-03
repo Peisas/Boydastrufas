@@ -41,7 +41,7 @@ padding:20px;
 background:rgba(0,0,0,.25);
 backdrop-filter:blur(10px);
 padding:40px;
-border-radius:25px;
+border-radius:30px;
 text-align:center;
 max-width:700px;
 width:100%;
@@ -49,7 +49,7 @@ box-shadow:0 15px 40px rgba(0,0,0,.4);
 }
 
 .logo{
-font-size:55px;
+font-size:60px;
 margin-bottom:15px;
 }
 
@@ -59,14 +59,17 @@ font-weight:800;
 letter-spacing:2px;
 }
 
-p{
+.sub{
 margin-top:10px;
 font-size:18px;
 opacity:.95;
 }
 
-.btn{
-display:inline-block;
+.catalogo-btn{
+display:inline-flex;
+align-items:center;
+justify-content:center;
+gap:12px;
 margin-top:30px;
 padding:15px 35px;
 background:#111;
@@ -75,10 +78,20 @@ text-decoration:none;
 border-radius:50px;
 font-weight:700;
 transition:.3s;
+box-shadow:0 10px 25px rgba(0,0,0,.3);
 }
 
-.btn:hover{
+.catalogo-btn:hover{
 transform:scale(1.05);
+}
+
+.catalogo-btn img{
+width:42px;
+height:42px;
+border-radius:50%;
+object-fit:cover;
+border:2px solid #FFD700;
+background:#fff;
 }
 
 .catalogo{
@@ -105,8 +118,11 @@ background:#1b1b1b;
 border-radius:20px;
 padding:25px;
 transition:.4s;
-border-top:6px solid #009B3A;
 box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+.card:nth-child(1){
+border-top:6px solid #009B3A;
 }
 
 .card:nth-child(2){
@@ -127,7 +143,7 @@ border-top:6px solid #FFD700;
 
 .card:hover{
 transform:translateY(-10px);
-box-shadow:0 20px 35px rgba(255,215,0,.2);
+box-shadow:0 20px 35px rgba(255,215,0,.25);
 }
 
 .nome{
@@ -217,12 +233,13 @@ color:#aaa;
 
 <h1>BOY DAS TRUFAS</h1>
 
-<p>
+<p class="sub">
 O sabor que alegra o seu dia!
 </p>
 
-<a href="#catalogo" class="btn">
-VER CATÁLOGO
+<a href="#catalogo" class="catalogo-btn">
+<img src="logo.png" alt="Logo">
+<span>VER CATÁLOGO</span>
 </a>
 
 </div>
@@ -245,7 +262,7 @@ VER CATÁLOGO
 
 <div class="card">
 <div class="nome">Amendoim</div>
-<div class="desc">Recheio cremoso e artesanal.</div>
+<div class="desc">Recheio artesanal.</div>
 <div class="preco">R$ 4,00</div>
 </div>
 
@@ -257,7 +274,7 @@ VER CATÁLOGO
 
 <div class="card">
 <div class="nome">Limão</div>
-<div class="desc">Equilíbrio perfeito entre doce e cítrico.</div>
+<div class="desc">Doce com toque cítrico.</div>
 <div class="preco">R$ 4,00</div>
 </div>
 
@@ -272,19 +289,19 @@ VER CATÁLOGO
 <div class="info">
 
 <div class="boxinfo">
-⭐ Qualidade Premium
+⭐ Ingredientes selecionados
 </div>
 
 <div class="boxinfo">
-🥄 Recheios Generosos
+🥄 Recheios cremosos
 </div>
 
 <div class="boxinfo">
-👨‍🍳 Produção Artesanal
+👨‍🍳 Produção artesanal
 </div>
 
 <div class="boxinfo">
-❤️ Feito com Amor
+❤️ Feito com amor
 </div>
 
 </div>
@@ -307,9 +324,7 @@ VER CATÁLOGO
 
 <h2>Boy das Trufas</h2>
 
-<p>
-A melhor trufa da cidade.
-</p>
+<p>A melhor trufa da cidade.</p>
 
 </footer>
 
