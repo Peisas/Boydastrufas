@@ -5,160 +5,313 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Boy das Trufas</title>
 
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
 <style>
 
-body{
+*{
 margin:0;
-font-family:Arial,sans-serif;
-background:linear-gradient(135deg,#f8e8c7,#ffe26d,#3ea34d);
-color:#222;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
 }
 
-.container{
-max-width:900px;
-margin:auto;
+body{
+background:#111;
+color:#fff;
+overflow-x:hidden;
+}
+
+.hero{
+height:100vh;
+background:linear-gradient(
+135deg,
+#009B3A 0%,
+#FFD700 50%,
+#D21034 100%
+);
+display:flex;
+align-items:center;
+justify-content:center;
 padding:20px;
 }
 
-.card{
-background:#fff7e6;
+.box{
+background:rgba(0,0,0,.25);
+backdrop-filter:blur(10px);
+padding:40px;
 border-radius:25px;
-padding:25px;
-box-shadow:0 8px 20px rgba(0,0,0,0.3);
 text-align:center;
+max-width:700px;
+width:100%;
+box-shadow:0 15px 40px rgba(0,0,0,.4);
 }
 
 .logo{
-font-size:45px;
-font-weight:bold;
-color:#2e7d32;
-}
-
-.sub{
-color:#d32f2f;
-font-size:22px;
-margin-bottom:20px;
+font-size:55px;
+margin-bottom:15px;
 }
 
 h1{
-font-size:60px;
-margin:10px 0;
-color:#4a2c12;
+font-size:3rem;
+font-weight:800;
+letter-spacing:2px;
 }
 
-.menu{
-margin-top:25px;
+p{
+margin-top:10px;
+font-size:18px;
+opacity:.95;
 }
 
-.item{
-display:flex;
-justify-content:space-between;
-padding:15px;
-border-bottom:2px dashed #ccc;
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:#111;
+color:#FFD700;
+text-decoration:none;
+border-radius:50px;
+font-weight:700;
+transition:.3s;
+}
+
+.btn:hover{
+transform:scale(1.05);
+}
+
+.catalogo{
+padding:70px 20px;
+max-width:1000px;
+margin:auto;
+}
+
+.titulo{
+text-align:center;
+font-size:42px;
+color:#FFD700;
+margin-bottom:40px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1b1b1b;
+border-radius:20px;
+padding:25px;
+transition:.4s;
+border-top:6px solid #009B3A;
+box-shadow:0 10px 25px rgba(0,0,0,.3);
+}
+
+.card:nth-child(2){
+border-top:6px solid #FFD700;
+}
+
+.card:nth-child(3){
+border-top:6px solid #D21034;
+}
+
+.card:nth-child(4){
+border-top:6px solid #009B3A;
+}
+
+.card:nth-child(5){
+border-top:6px solid #FFD700;
+}
+
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 20px 35px rgba(255,215,0,.2);
+}
+
+.nome{
 font-size:24px;
-font-weight:bold;
+font-weight:700;
+margin-bottom:10px;
 }
 
-.price{
-color:#1b8f2d;
+.desc{
+opacity:.8;
+margin-bottom:20px;
 }
 
-.premium{
-background:#4a2c12;
-color:white;
+.preco{
+font-size:30px;
+font-weight:800;
+color:#FFD700;
+}
+
+.info{
+margin-top:50px;
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:20px;
+}
+
+.boxinfo{
+background:#1b1b1b;
 padding:20px;
 border-radius:18px;
-margin-top:25px;
+text-align:center;
 }
 
-.delivery{
-margin-top:20px;
-background:#198754;
-color:white;
-padding:18px;
-border-radius:18px;
+.entrega{
+margin-top:40px;
+padding:20px;
+background:linear-gradient(90deg,#009B3A,#FFD700,#D21034);
+color:#111;
 font-size:28px;
-font-weight:bold;
+font-weight:800;
+border-radius:20px;
+text-align:center;
 }
 
-.whatsapp{
+.instagram{
+text-align:center;
+margin:50px 0;
+}
+
+.instagram a{
 display:inline-block;
-margin-top:25px;
-background:#25D366;
-color:white;
-padding:16px 35px;
-border-radius:50px;
+padding:16px 40px;
+background:#111;
+border:2px solid #FFD700;
+color:#FFD700;
 text-decoration:none;
-font-size:22px;
-font-weight:bold;
+border-radius:50px;
+font-weight:700;
+transition:.3s;
 }
 
-.whatsapp:hover{
-background:#1eb955;
+.instagram a:hover{
+background:#FFD700;
+color:#111;
+}
+
+footer{
+padding:30px;
+background:#000;
+text-align:center;
+color:#aaa;
 }
 
 </style>
+
 </head>
+
 <body>
 
-<div class="container">
+<section class="hero">
 
-<div class="card">
+<div class="box">
 
-<div class="logo">🍫 BOY DAS TRUFAS</div>
-<div class="sub">Melhor trufa da cidade</div>
-
-<h1>CARDÁPIO</h1>
-
-<div class="menu">
-
-<div class="item">
-<span>OVOMALTINE</span>
-<span class="price">R$4,00</span>
+<div class="logo">
+🍫
 </div>
 
-<div class="item">
-<span>AMENDOIM</span>
-<span class="price">R$4,00</span>
-</div>
+<h1>BOY DAS TRUFAS</h1>
 
-<div class="item">
-<span>MARACUJÁ</span>
-<span class="price">R$4,00</span>
-</div>
+<p>
+O sabor que alegra o seu dia!
+</p>
 
-<div class="item">
-<span>LIMÃO</span>
-<span class="price">R$4,00</span>
-</div>
-
-<div class="item">
-<span>NINHO COM OREO</span>
-<span class="price">R$4,00</span>
-</div>
-
-</div>
-
-<div class="premium">
-<h2>⭐ QUALIDADE PREMIUM ⭐</h2>
-
-✔ Ingredientes selecionados<br>
-✔ Recheios cremosos<br>
-✔ Produção artesanal<br>
-✔ Sabor que conquista!
-</div>
-
-<div class="delivery">
-🚚 TAXA DE ENTREGA: R$2,00
-</div>
-
-<a class="whatsapp" href="https://wa.me/5599999999999">
-PEDIR NO WHATSAPP
+<a href="#catalogo" class="btn">
+VER CATÁLOGO
 </a>
 
 </div>
 
+</section>
+
+<section class="catalogo" id="catalogo">
+
+<h2 class="titulo">
+🍫 CATÁLOGO
+</h2>
+
+<div class="grid">
+
+<div class="card">
+<div class="nome">Ovomaltine</div>
+<div class="desc">Trufa recheada premium.</div>
+<div class="preco">R$ 4,00</div>
 </div>
+
+<div class="card">
+<div class="nome">Amendoim</div>
+<div class="desc">Recheio cremoso e artesanal.</div>
+<div class="preco">R$ 4,00</div>
+</div>
+
+<div class="card">
+<div class="nome">Maracujá</div>
+<div class="desc">Sabor tropical irresistível.</div>
+<div class="preco">R$ 4,00</div>
+</div>
+
+<div class="card">
+<div class="nome">Limão</div>
+<div class="desc">Equilíbrio perfeito entre doce e cítrico.</div>
+<div class="preco">R$ 4,00</div>
+</div>
+
+<div class="card">
+<div class="nome">Ninho com Oreo</div>
+<div class="desc">O favorito da galera.</div>
+<div class="preco">R$ 4,00</div>
+</div>
+
+</div>
+
+<div class="info">
+
+<div class="boxinfo">
+⭐ Qualidade Premium
+</div>
+
+<div class="boxinfo">
+🥄 Recheios Generosos
+</div>
+
+<div class="boxinfo">
+👨‍🍳 Produção Artesanal
+</div>
+
+<div class="boxinfo">
+❤️ Feito com Amor
+</div>
+
+</div>
+
+<div class="entrega">
+🛵 TAXA DE ENTREGA: R$ 2,00
+</div>
+
+<div class="instagram">
+
+<a href="https://instagram.com/boydastrufas" target="_blank">
+📸 ACESSAR INSTAGRAM
+</a>
+
+</div>
+
+</section>
+
+<footer>
+
+<h2>Boy das Trufas</h2>
+
+<p>
+A melhor trufa da cidade.
+</p>
+
+</footer>
 
 </body>
 </html>
